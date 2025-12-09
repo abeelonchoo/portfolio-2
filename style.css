@@ -1,0 +1,101 @@
+body{
+    display:flex;
+    flex-direction: column;
+    height: 95vh;
+    background: linear-gradient(90deg, black, #21020e);
+    margin: 0;
+    padding: 0;
+    position: relative;
+}
+
+h1{
+    color: white;
+    font-family: "Varela Round", sans-serif;
+    line-height: 1.5;
+    margin-top: 5rem;
+    font-size: 40px;
+}
+
+a:not(#buynow){
+    text-decoration: none;
+    color: white;
+    font-family: "Varela Round", sans-serif;
+    transition: transform 1s ease;
+    margin-top: 2rem;
+    margin-right: 1.5rem;
+}
+
+p{
+    color: white;
+    width:50%;
+    font-family: "Varela Round", sans-serif;
+}
+
+.navbar{
+    align-self: flex-end;
+    display: flex;
+    gap:0.5rem;
+  
+
+}
+
+a:not(#buynow):hover {
+    transform: translateY(-5px);
+}
+
+#buynow{
+    border: 2px solid #8d0d3e;
+    padding: 10px 10px;
+    border-radius: 5px;
+     text-decoration: none;
+    color: white;
+    font-family: "Varela Round", sans-serif;
+     margin-top: 1.2rem;
+     margin-right: 1.5rem;
+}
+
+#buynow:hover{
+    background-color: #d30856;
+    border:2px solid #d30856;
+    box-shadow: 2px 1px 20px 5px #ff0062;
+}
+
+h1, p, .find-me{
+    margin-left: 5%;
+}
+
+span{
+    color: #be1254;
+    text-shadow: 2px 2px 50px #be1254;
+}
+
+.find-me{
+    color: white;
+    font-family: "Varela Round", sans-serif;
+   margin-top: 5%;
+   font-size: 20px;
+}
+
+.socials {
+    display: flex;
+    gap:15px;
+}
+
+i{
+    font-size: 20px;
+    transition: font-size 0.5s ease;
+}
+i:hover{
+    font-size: 25px;
+}
+
+img{
+    position: absolute;
+margin-top: 15%;
+margin-left: 70%;
+transition: transform 1s ease;
+}
+
+img:hover{
+    transform: scale(1.5);
+}
